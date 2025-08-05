@@ -1,2 +1,3 @@
 This is my second file for Git course.
 Changes in the file two
+Third change in the file two.
