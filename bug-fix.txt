@@ -1,2 +1,3 @@
 first bug fix in the bug fix branch.
 second bug fixed
+third bug fixed.
